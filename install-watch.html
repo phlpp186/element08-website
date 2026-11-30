@@ -2,37 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Install on your Garmin watch: ELEMENT | 08</title>
   <meta name="description" content="Download the ELEMENT | 08 watch app for your Garmin Descent or fenix, and copy it to your watch over USB.">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container">
-      <a href="/" class="nav-wordmark">ELEMENT <span class="pipe">|</span> 08</a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="/" data-i18n="nav.home">Home</a></li>
-          <li><a href="privacy.html" data-i18n="nav.privacyShort">Privacy</a></li>
-          <li><a href="terms.html" data-i18n="nav.termsShort">Terms</a></li>
-        </ul>
-      </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme (light / mid / dark)">
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="icon-mid" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18z" fill="currentColor" stroke="none"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
-      </button>
-      <select id="lang-select" class="lang-select" aria-label="Language"></select>
-    </div>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/">ELEMENT<b>|</b>08</a>
+    <nav aria-label="Main" data-i18n-aria="nav.aria">
+      <a href="index.html#log" data-i18n="nav.logbook">Logbook</a>
+      <a href="index.html#train" data-i18n="nav.training">Training</a>
+      <a href="index.html#fitness" data-i18n="nav.fitness">Fitness</a>
+      <a href="index.html#watch" data-i18n="nav.watch">Watch</a>
+      <a href="index.html#coach" data-i18n="nav.coaching">Coaching</a>
+      <a href="index.html#analyze" data-i18n="nav.analyze">Analyzer</a>
+      <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+      <a href="index.html#get" data-i18n="nav.get">Get the app</a>
+    </nav>
+    <select id="lang-select" class="lang-select" aria-label="Language"></select>
   </header>
+</div>
 
-  <div class="container legal">
+  <div class="container legal" lang="en">
     <h1>Install on your Garmin watch</h1>
     <p class="last-updated">Last updated: November 29, 2026</p>
 
@@ -62,13 +61,13 @@
       sending, and check the sessions are in your logbook <em>before</em> you
       copy a new file across.</p>
 
-    <h2><span class="slash">//</span> BEFORE YOU START</h2>
+    <h2>BEFORE YOU START</h2>
     <p><strong>This app does not make breath-hold training safe.</strong> Never train in or near water alone, and never without a trained buddy within arm's reach. A watch cannot rescue you and a spectator is not a safety. Read <a href="safety.html">Safety &amp; Contraindications</a> first if you have not.</p>
     <p>You also need the <strong>ELEMENT | 08 phone app</strong> (<a href="https://apps.apple.com/app/id6762002010">iPhone</a> or <a href="https://play.google.com/store/apps/details?id=com.apneaadvantage.element08">Android</a>) to build sessions and receive your dives. The watch app on its own has nowhere to send them.</p>
 
     <p>You will need a computer. This cannot be done from a phone.</p>
 
-    <h2><span class="slash">//</span> WHAT YOUR WATCH CAN DO</h2>
+    <h2>WHAT YOUR WATCH CAN DO</h2>
     <p>Not every watch can do everything, and the differences are hardware, not software. Read this before you install, so nothing is a surprise afterwards.</p>
 
     <div style="overflow-x:auto">
@@ -102,7 +101,7 @@
 
     <p><strong>Turn detection is imperfect.</strong> With fins the signal is clear and it is right almost every time. Without fins, every arm stroke looks like a turn to a sensor, and it gets it wrong more often. Either way you can add, move or delete turns yourself in the app afterwards, and your correction always wins.</p>
 
-    <h2><span class="slash">//</span> 1 &middot; DOWNLOAD THE FILE FOR YOUR WATCH</h2>
+    <h2>1 &middot; DOWNLOAD THE FILE FOR YOUR WATCH</h2>
     <p>Every model needs its own file. Choosing the wrong one is the most common mistake, and the watch gives you no error: the app simply never appears.</p>
     <p>
       <select id="dev" class="lang-select" style="max-width:100%;width:auto;min-width:18rem">
@@ -131,13 +130,13 @@
     <p id="dl" style="display:none"><a id="dlLink" class="btn btn-primary" href="#" download>Download</a> <span id="dlName" style="opacity:.6"></span></p>
     <p>Save it somewhere you will find again. Your Downloads folder is fine.</p>
 
-    <h2><span class="slash">//</span> 2 &middot; OPENMTP: MAC ONLY, AND NEVER FOR A DESCENT G1</h2>
+    <h2>2 &middot; OPENMTP: MAC ONLY, AND NEVER FOR A DESCENT G1</h2>
     <p class="warn" id="g1-skip" style="display:none"><strong>You chose a Descent G1, so this step is not for you.</strong> Do not download OpenMTP. Go straight to step 3.</p>
     <p><strong>Descent G1 owners can skip this step.</strong> The G1 appears as an ordinary USB drive, so your computer can open it without help.</p>
     <p>Every other model (G2, Mk2, Mk3, fenix, and the rest) uses a transfer mode called MTP. Windows understands it already, so Windows users can skip this step too. <strong>macOS cannot</strong>, because Apple only supports its own media devices, so Mac users need one free tool:</p>
     <p><a class="btn btn-primary" href="https://openmtp.ganeshrvel.com/" target="_blank" rel="noopener">Download OpenMTP</a> <span style="opacity:.6">free and open source</span></p>
 
-    <h2><span class="slash">//</span> 3 &middot; CONNECT THE WATCH</h2>
+    <h2>3 &middot; CONNECT THE WATCH</h2>
     <p>Plug the watch into the computer with its charging cable. Use a cable you know carries data: many charging cables carry power only, and that looks exactly like a broken connection.</p>
     <p><strong>Now look at the watch.</strong> It asks <em>"Use MTP (media transfer)?"</em>. Answer <strong>Yes</strong>. Until you do, the watch stays completely invisible to the computer.</p>
     <figure class="install-shot">
@@ -150,7 +149,7 @@
       <figcaption>The USB symbol means the watch is ready to transfer.</figcaption>
     </figure>
 
-    <h2><span class="slash">//</span> 4 &middot; OPEN THE WATCH'S STORAGE</h2>
+    <h2>4 &middot; OPEN THE WATCH'S STORAGE</h2>
     <p class="warn" id="g1-route" style="display:none"><strong>Descent G1:</strong> open the drive that appears, then <strong>GARMIN</strong>, then <strong>Apps</strong>, and go to step 6. Everything below about OpenMTP is for other watches.</p>
     <p><strong>Descent G1, or any watch on Windows:</strong> the watch appears like a normal drive. Open it, then open the <strong>GARMIN</strong> folder, then <strong>Apps</strong>, and skip to step 6.</p>
     <p><strong>Everything else on macOS:</strong> open OpenMTP. It shows two panes: your computer on the left, the watch on the right.</p>
@@ -165,14 +164,14 @@
       <figcaption>The watch is open. Now find the GARMIN folder, and inside it, Apps.</figcaption>
     </figure>
 
-    <h2><span class="slash">//</span> 5 &middot; FIND YOUR DOWNLOADED FILE</h2>
+    <h2>5 &middot; FIND YOUR DOWNLOADED FILE</h2>
     <p>In the left pane, navigate to wherever you saved the <code>.prg</code> file in step 1, most likely Downloads. In the right pane, open <strong>GARMIN</strong> and then <strong>Apps</strong>.</p>
     <figure class="install-shot">
       <img src="img/install/5-openmtp-find-prg.png" alt="OpenMTP with the .prg file on the left and the watch's Apps folder on the right.">
       <figcaption>Your file on the left, the watch's <code>Apps</code> folder on the right. You will have one <code>.prg</code> file, not a folder full of them.</figcaption>
     </figure>
 
-    <h2><span class="slash">//</span> 6 &middot; COPY THE FILE ACROSS</h2>
+    <h2>6 &middot; COPY THE FILE ACROSS</h2>
     <p>Drag the <code>.prg</code> file from the left pane into the watch's <strong>Apps</strong> folder on the right. When it appears there, you are done.</p>
     <p><strong>Updating?</strong> First delete every older <code>ELEMENT08</code> file in <strong>Apps</strong>. If your browser saved the new download as <code>ELEMENT08-descentg1-2.prg</code> or similar, an old copy left beside it can be the one the watch keeps running.</p>
     <figure class="install-shot">
@@ -181,7 +180,7 @@
     </figure>
     <p>Eject or unplug the watch.</p>
 
-    <h2><span class="slash">//</span> 7 &middot; START IT ON THE WATCH</h2>
+    <h2>7 &middot; START IT ON THE WATCH</h2>
     <p>ELEMENT | 08 now appears in your watch's activity list, alongside the built-in activities.</p>
     <figure class="install-shot">
       <img src="img/install/7-app-list.jpg" alt="ELEMENT 08 listed among the watch's activities.">
@@ -189,7 +188,7 @@
     </figure>
     <p>To send a training session to it, open the phone app, build the session, and choose the watch as the target. Both apps need to be open while a session transfers.</p>
 
-    <h2><span class="slash">//</span> IF SOMETHING GOES WRONG</h2>
+    <h2>IF SOMETHING GOES WRONG</h2>
     <ul>
       <li><strong>Nothing appears on the computer.</strong> Check the watch screen first: an unanswered <em>"Use MTP"</em> prompt keeps it invisible. Unplug and plug in again if you missed it.</li>
       <li><strong>OpenMTP says the device is not connected.</strong> Wait 30 seconds and press refresh. If it persists, quit <strong>Garmin Express</strong> and any other transfer tool: they claim the watch and OpenMTP cannot see it while they are running.</li>
@@ -199,7 +198,7 @@
       <li><strong>Still stuck?</strong> Write to <a href="mailto:apnea.advantage@gmail.com">apnea.advantage@gmail.com</a> with your watch model and whether you are on Windows or a Mac.</li>
     </ul>
 
-    <h2><span class="slash">//</span> UPDATES</h2>
+    <h2>UPDATES</h2>
     <p>Because the app is not on the Connect IQ store, it will not update itself. When a new version is released, come back here and copy the new file over the old one exactly the same way.</p>
 
     <p class="warn"><strong>Sync everything before you update.</strong> Sessions
@@ -217,19 +216,20 @@
     <p>If a session does not appear, it is still on the watch and it is also in the FIT the watch wrote, so Garmin Connect and a file import still have it. Sort that out before updating rather than after.</p>
   </div>
 
-  <footer class="site-footer">
-    <div class="container">
-      <ul class="footer-links">
-        <li><a href="install-watch.html">Install on Garmin</a></li>
-        <li><a href="import-dive-computer.html">Import dives</a></li>
-        <li><a href="safety.html" data-i18n="footer.safety">Safety &amp; Contraindications</a></li>
-        <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
-        <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
-        <li><a href="impressum.html" data-i18n="footer.impressum">Impressum</a></li>
-      </ul>
-      <p class="footer-copy" data-i18n-html="footer.copy">&copy; 2026 ELEMENT | 08. All rights reserved.</p>
-    </div>
+<div class="wrap">
+  <footer>
+    <ul>
+      <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="install-watch.html" data-i18n="footer.install">Install on Garmin</a></li>
+      <li><a href="import-dive-computer.html" data-i18n="footer.import">Import dives</a></li>
+      <li><a href="safety.html" data-i18n="footer.safety">Safety &amp; Contraindications</a></li>
+      <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+      <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
+      <li><a href="impressum.html" data-i18n="footer.impressum">Impressum</a></li>
+    </ul>
+    <p data-i18n-html="footer.copy">&copy; 2026 ELEMENT | 08. All rights reserved.</p>
   </footer>
+</div>
 
   <script>
     (function () {

@@ -183,6 +183,51 @@ footer a:hover { color: var(--ink); }
 .faq-answer strong { color: var(--ink); font-weight: 600; }
 .faq-answer a { color: var(--pen); }
 
+/* Document pages: safety, install, import, legal texts, account pages. They
+   keep their own markup (.container.legal, h2 sections, .warn, .cap-table);
+   only the look comes from here. */
+:root { --yes: #1e7d52; --part: #9a6700; --no: #6b7f8a; --warn: #b07800; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --yes: #4cc38a; --part: #e0b050; --no: #8fa3ad; --warn: #e0b050; } }
+:root[data-theme="dark"] { --yes: #4cc38a; --part: #e0b050; --no: #8fa3ad; --warn: #e0b050; }
+.container { max-width: 1120px; margin: 0 auto; }
+.legal { max-width: 760px; margin: 0 auto; padding-block: 28px 64px; }
+.legal h1 { font-size: clamp(36px, 5.4vw, 54px); margin-bottom: 12px; }
+.legal .last-updated { font-family: var(--display); font-size: 15px; letter-spacing: .06em; color: var(--muted); margin-bottom: 6px; }
+.legal .last-updated a { color: var(--pen); }
+.legal h1 + p:not(.last-updated), .legal .last-updated + p:not(.last-updated) { margin-top: 28px; }
+.legal h2 { font-size: 25px; letter-spacing: .04em; margin: 48px 0 12px; }
+.legal h2::before { content: ""; display: block; width: 28px; height: 3px; background: var(--red); margin-bottom: 12px; }
+.legal h3 { font-size: 21px; margin: 28px 0 8px; }
+.legal p, .legal li { margin-bottom: 12px; }
+.legal ul, .legal ol { padding-left: 22px; margin: 0 0 12px; }
+.legal li::marker { color: var(--red); }
+.legal a { color: var(--pen); }
+.legal strong { font-weight: 600; }
+.legal em { font-style: italic; }
+.legal code { font-family: ui-monospace, Menlo, monospace; font-size: .88em; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+.slash { display: none; }
+.legal .warn { border-left: 3px solid var(--warn); background: color-mix(in srgb, var(--warn) 9%, transparent); padding: 12px 16px; border-radius: 0 3px 3px 0; margin: 18px 0; }
+.legal .faq-item { margin: 10px 0; }
+.legal .faq-answer p { margin-bottom: 0; }
+.legal .install-history { margin: 18px 0; }
+.btn { cursor: pointer; }
+.btn-primary { background: var(--red); color: #fff; }
+.legal a.btn { text-decoration: none; }
+.legal a.btn-primary { color: #fff; }
+.download-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+.install-shot { margin: 1.4rem 0 1.8rem; }
+.install-shot img { width: 100%; max-width: 560px; border-radius: 3px; border: 1px solid var(--line); }
+.install-shot figcaption { margin-top: .55rem; font-size: 15px; color: var(--muted); max-width: 560px; }
+.cap-table { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-size: 15px; min-width: 620px; }
+.cap-table th, .cap-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.cap-table thead th { font-family: var(--display); font-weight: 600; font-size: 17px; letter-spacing: .02em; }
+.cap-table tbody td:first-child { color: var(--muted); }
+.cap-table .cap-note { font-weight: 400; color: var(--muted); font-size: 13px; }
+.cap-table .y { color: var(--yes); font-weight: 600; }
+.cap-table .p { color: var(--part); font-weight: 600; }
+.cap-table .n { color: var(--no); }
+.legal select.lang-select { font-size: 17px; padding: 8px 10px; }
+
 @media (max-width: 900px) {
   .four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .log { grid-template-columns: 1fr; }
@@ -206,3 +251,5 @@ footer a:hover { color: var(--ink); }
   .shots.web .browser + .browser { width: 100%; margin: 0; }
 }
 @media (max-width: 460px) { .four { grid-template-columns: 1fr; } }
+button.btn { border: 0; font-family: var(--display); }
+.btn:disabled { opacity: .6; cursor: default; }
