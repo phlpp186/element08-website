@@ -1,12 +1,12 @@
-/* ELEMENT | 08 homepage (v7) and FAQ page.
+/* ELEMENT | 08 site stylesheet (the v7 look), for every page.
  *
  * The homepage descends a dive line: Philipp at the surface, then one stop per
  * part of ELEMENT | 08 and back up for the download. Every screen is real.
- * The other pages still use style.css; this file is separate so the v7 look
- * can move to them page by page without touching what they share today.
+ * The document pages (safety, install, legal, account) keep their own markup
+ * and are styled further down; so is the pricing page.
  *
  * Colour follows the OS (prefers-color-scheme). data-theme="light" / "dark"
- * on <html> forces one, the same attribute theme.js sets on the other pages.
+ * on <html> forces one.
  */
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Caveat:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap');
 
@@ -253,3 +253,34 @@ footer a:hover { color: var(--ink); }
 @media (max-width: 460px) { .four { grid-template-columns: 1fr; } }
 button.btn { border: 0; font-family: var(--display); }
 .btn:disabled { opacity: .6; cursor: default; }
+
+/* Pricing page */
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; padding-block: 12px 8px; }
+.plan { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 24px 22px; display: grid; gap: 14px; }
+.plan.pop { border: 2px solid var(--red); }
+.plan .ribbon { position: absolute; top: -12px; left: 20px; white-space: nowrap; background: var(--red); color: #fff; font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; padding: 2px 10px; border-radius: 3px; }
+.plan h2 { font-size: 34px; }
+.plan .blurb { color: var(--muted); font-size: 16px; line-height: 1.45; }
+.price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-family: var(--display); }
+.price .amt { font-size: 48px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
+.price .per { font-size: 18px; color: var(--muted); letter-spacing: .03em; }
+.plan .alt { font-family: var(--display); font-size: 15px; letter-spacing: .04em; color: var(--muted); margin-top: -6px; }
+.plan .list { font-size: 16px; line-height: 1.45; gap: 9px; }
+.plan .list li.ai { color: var(--pen); }
+.plan .btn { justify-self: start; margin-top: 4px; }
+.addon { margin-block: 40px 8px; background: var(--deep); color: var(--on-deep); border-radius: 3px; padding: 28px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+.addon > div { min-width: 0; display: grid; gap: 12px; }
+.addon .eyebrow { color: #9fbccb; }
+.addon p { color: #c6d8e0; }
+.addon .price .per, .addon .alt { color: #9fbccb; }
+.why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-block: 40px 8px; }
+.why > div { display: grid; gap: 8px; }
+.why h3 { font-size: 24px; }
+.why p { color: var(--muted); }
+.fine { color: var(--muted); font-size: 15px; padding-bottom: 24px; }
+.fine a { color: var(--pen); }
+@media (max-width: 860px) {
+  .plans, .addon, .why { grid-template-columns: 1fr; }
+}
+.page-head .lede { max-width: 58ch; }
+.why + section .faq-list { padding-top: 32px; }
