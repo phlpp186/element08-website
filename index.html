@@ -2,584 +2,321 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="meta.title.home">ELEMENT | 08: Freediving Performance System</title>
-  <meta name="description" data-i18n-content="meta.desc.home" content="Breath hold training, logbook, and performance analytics for freedivers. CO2 & O2 tables, breathwork, oximeter support, dive log import.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-i18n="home.meta.title">ELEMENT | 08: the freediving logbook, made by a freediving coach</title>
+  <meta name="description" data-i18n-content="home.meta.desc" content="Log every dive from your Garmin or Apple Watch, train with plans, timers and filmed drills, see what works in Insights, and share one logbook with your coach. Free to start.">
+  <meta property="og:title" content="ELEMENT | 08: the freediving logbook, made by a freediving coach">
+  <meta property="og:description" content="Log every dive from your watch, train with plans and filmed drills, and share one logbook with your coach.">
+  <meta property="og:image" content="https://element08.io/img/home/dive-cwt.jpg">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-  <!-- ── Header ──────────────────────────────────────────────────────── -->
-  <header class="site-header">
-    <div class="container">
-      <a href="/" class="nav-wordmark">ELEMENT <span class="pipe">|</span> 08</a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#features" data-i18n="nav.features">Features</a></li>
-          <li><a href="https://coach.element08.io" data-i18n="nav.coaches">For Coaches ↗</a></li>
-          <li><a href="https://analyze.element08.io" data-i18n="nav.analyzer">Analyzer ↗</a></li>
-          <li><a href="#roadmap" data-i18n="nav.roadmap">Roadmap</a></li>
-          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
-          <li><a href="#download" data-i18n="nav.download">Download</a></li>
-        </ul>
-      </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme (light / mid / dark)">
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="icon-mid" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18z" fill="currentColor" stroke="none"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
-      </button>
-      <select id="lang-select" class="lang-select" aria-label="Language"></select>
-    </div>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/">ELEMENT<b>|</b>08</a>
+    <nav aria-label="Main" data-i18n-aria="nav.aria">
+      <a href="#log" data-i18n="nav.logbook">Logbook</a>
+      <a href="#train" data-i18n="nav.training">Training</a>
+      <a href="#fitness" data-i18n="nav.fitness">Fitness</a>
+      <a href="#watch" data-i18n="nav.watch">Watch</a>
+      <a href="#coach" data-i18n="nav.coaching">Coaching</a>
+      <a href="#analyze" data-i18n="nav.analyze">Analyzer</a>
+      <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+      <a href="#get" data-i18n="nav.get">Get the app</a>
+    </nav>
+    <select id="lang-select" class="lang-select" aria-label="Language"></select>
   </header>
 
-  <!-- ── Hero ────────────────────────────────────────────────────────── -->
   <section class="hero">
-    <div class="container">
-      <img src="img/icon.png" alt="ELEMENT | 08 app icon" class="hero-icon">
-      <h1 class="hero-title">ELEMENT <span class="pipe">|</span> 08</h1>
-      <p class="hero-tagline" data-i18n="hero.tagline">Freediving Performance System</p>
-      <p class="hero-desc" data-i18n="hero.desc">
-        Build custom breath hold and breathwork sessions, track your SpO2 with a
-        Bluetooth oximeter, import dive computer logs, and analyze your performance
-        over time.
-      </p>
+    <div>
+      <p class="eyebrow" data-i18n="home.hero.eyebrow">A freediving logbook, made by a freediving coach</p>
+      <h1 data-i18n="home.hero.title">I coach freedivers. This is the app for it.</h1>
+      <p class="lede" data-i18n-html="home.hero.lede">ELEMENT | 08 logs every dive from your watch, helps you to figure out what is working, and puts you and your coach in the same logbook. <strong>An app, watch apps, a coaching portal and an analyzer</strong>, all connected.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#get" data-i18n="home.cta.get">Get the app</a>
+        <a class="btn ghost" href="install-watch.html" data-i18n="home.cta.garmin">Garmin watch app</a>
+      </div>
+      <a class="textlink" href="#four" data-i18n="home.hero.more">See everything it does ›</a>
+    </div>
+    <div class="fan" role="group" aria-label="Three app screens" data-i18n-aria="home.hero.fanAria">
+      <div class="phone"><img src="img/home/home-today-clean.jpg" width="540" height="1174" data-i18n-alt="home.alt.heroHome" alt="Home screen in the light Clean theme: today's pool session with tick boxes and this week's total"></div>
+      <div class="phone"><img src="img/home/dive-cwt.jpg" width="540" height="1174" data-i18n-alt="home.alt.heroDive" alt="A CWT dive to 30.6 m with descent and ascent speed and the heart-rate curve over the profile"></div>
+      <div class="phone"><img src="img/home/insights-overview.jpg" width="540" height="1174" data-i18n-alt="home.alt.heroInsights" alt="Insights overview in the Chalk theme: ready today, and patterns found in your own dives"></div>
     </div>
   </section>
 
-  <!-- ── Status strip ────────────────────────────────────────────────── -->
-  <div class="status-strip">
-    <div class="status-item">
-      <div class="status-val">7</div>
-      <div class="status-key" data-i18n="status.themes">Themes</div>
+  <section class="log" aria-label="About Philipp" data-i18n-aria="home.about.aria">
+    <img class="portrait-photo" src="img/home/philipp-freefall.jpg" width="988" height="1400" loading="lazy" data-i18n-alt="home.alt.portrait" alt="Philipp in freefall, diving head down along the line">
+    <div class="vita">
+      <div class="sig">Philipp Heinzelmann<small data-i18n="home.about.role">Founder and coach</small></div>
+      <dl>
+        <dt data-i18n="home.about.instructorK">Instructor</dt><dd data-i18n="home.about.instructorV">AIDA and Molchanovs certified, beginner to advanced</dd>
+        <dt data-i18n="home.about.recordsK">Records</dt><dd data-i18n="home.about.recordsV">German national records in CNF, DYN and DYNB</dd>
+        <dt data-i18n="home.about.worldsK">Worlds</dt><dd data-i18n="home.about.worldsV">World Apnea Pool Championships 2026: 2nd overall, 3rd in DYN and DNF</dd>
+        <dt data-i18n="home.about.poolK">Pool</dt><dd data-i18n="home.about.poolV">German national champion 2026</dd>
+        <dt data-i18n="home.about.studentsK">Students</dt><dd data-i18n="home.about.studentsV">300+ taught, in the water and online</dd>
+        <dt data-i18n="home.about.privateK">Private</dt><dd data-i18n-html="home.about.privateV">Courses and one-to-one coaching at <a href="https://apnea-advantage.com">apnea-advantage.com</a></dd>
+      </dl>
     </div>
-    <div class="status-item">
-      <div class="status-val">4</div>
-      <div class="status-key" data-i18n="status.voices">Voices</div>
+  </section>
+
+  <section id="four" aria-label="The four parts of ELEMENT | 08" data-i18n-aria="home.four.aria">
+    <h2 style="margin-bottom:20px" data-i18n="home.four.title">One account, four ways to use it.</h2>
+    <div class="four">
+      <a href="#log">
+        <div class="thumb"><img src="img/home/logbook-month-dark.jpg" alt="" loading="lazy"></div>
+        <span class="where" data-i18n="home.four.appWhere">iPhone · Android</span>
+        <h3 data-i18n="home.four.appTitle">The app</h3>
+        <p data-i18n="home.four.appText">Logbook, training plans, drills, insights and your coach, in your pocket.</p>
+      </a>
+      <a href="#watch">
+        <div class="thumb round"><img src="img/home/garmin-rest.jpg" alt="" loading="lazy"></div>
+        <span class="where">Garmin · Apple Watch</span>
+        <h3 data-i18n="home.four.watchTitle">Watch apps</h3>
+        <p data-i18n="home.four.watchText">Every pool dive detected on the wrist, its distance estimated, your rest timed.</p>
+      </a>
+      <a href="#coach">
+        <div class="thumb"><img src="img/home/coach-portal-thumb.jpg" alt="" loading="lazy"></div>
+        <span class="where">coach.element08.io</span>
+        <h3 data-i18n="home.four.coachTitle">Coach portal</h3>
+        <p data-i18n="home.four.coachText">Plans, athletes, reports and fees for coaches, in the browser.</p>
+      </a>
+      <a href="#analyze">
+        <div class="thumb"><img src="img/home/analyzer-thumb.jpg" alt="" loading="lazy"></div>
+        <span class="where">analyze.element08.io</span>
+        <h3 data-i18n="home.four.analyzerTitle">Analyzer</h3>
+        <p data-i18n="home.four.analyzerText">Your whole history on a big screen: progress, seasons, every dive compared.</p>
+      </a>
     </div>
-    <div class="status-item">
-      <div class="status-val">20+</div>
-      <div class="status-key" data-i18n="status.guided">Guided sessions</div>
-    </div>
-    <div class="status-item">
-      <div class="status-val">BLE</div>
-      <div class="status-key" data-i18n="status.oximeter">Oximeter</div>
-    </div>
+  </section>
+
+  <div class="descent">
+    <section class="stop" id="log">
+      <span class="tag">10 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.log.eyebrow">Your logbook</p>
+        <h2 data-i18n="home.log.title">Log from your watch, or by hand.</h2>
+        <p class="body" data-i18n="home.log.body">Import dives from several dive computers or log them by hand. Add gear, environment and conditions to track your long-term development and find patterns.</p>
+        <p class="reading">CWT 30.6 m <span>·</span> 1:44 <span>·</span> ↓ 0.77 m/s <span>·</span> ↑ 0.77 m/s <span>·</span> HR 72 → 51</p>
+        <p class="note" data-i18n="home.log.note">I wanted my speed for every 10 m. Now every diver has it.</p>
+      </div>
+      <div class="shots three">
+        <figure><div class="phone"><img src="img/home/logbook-month-dark.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.logMonth" alt="Month calendar: each day shows its sessions as icons, the best value and an effort dot"></div><figcaption class="cap" data-i18n="home.log.capMonth">The month</figcaption></figure>
+        <figure><div class="phone"><img src="img/home/logbook-day.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.logDay" alt="One day opened: five sessions with times, dives and an effort bar each, and the day load"></div><figcaption class="cap" data-i18n="home.log.capDay">One day</figcaption></figure>
+        <figure><div class="phone"><img src="img/home/dive-cwt.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.logDive" alt="Dive detail with depth profile and heart rate"></div><figcaption class="cap" data-i18n="home.log.capDive">One dive</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="stop flip" id="train">
+      <span class="tag">20 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.train.eyebrow">Training</p>
+        <h2 data-i18n="home.train.title">Build training plans, or follow pre-built ones.</h2>
+        <ul class="list">
+          <li data-i18n-html="home.train.li1"><b>Plans</b>: periodization made easy. Successful training follows a plan.</li>
+          <li data-i18n-html="home.train.li2"><b>Timers</b> for CO₂ and O₂ tables, breathing, relaxation and guided sessions, with voice cues.</li>
+          <li data-i18n-html="home.train.li3"><b>Drill library</b>: pool, EQ and fitness exercises for successful training.</li>
+        </ul>
+        <p class="note" data-i18n="home.train.note">Rest days are part of the plan.</p>
+      </div>
+      <div class="shots three">
+        <figure><div class="phone"><img src="img/home/plan-week.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.trainPlan" alt="Plan week in the Clean theme: sessions as tiles per day, rest days, today's session with tick boxes"></div><figcaption class="cap" data-i18n="home.train.capPlan">The plan</figcaption></figure>
+        <figure><div class="phone"><img src="img/home/today-session.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.trainToday" alt="Home: today's session from the plan"></div><figcaption class="cap" data-i18n="home.train.capToday">Today</figcaption></figure>
+        <figure><div class="phone"><img src="img/home/drills.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.trainDrills" alt="Drill library with search, shelf chips and filmed DNF drills"></div><figcaption class="cap" data-i18n="home.train.capDrills">Drills</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="stop" id="fitness">
+      <span class="tag">30 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.fit.eyebrow">Fitness</p>
+        <h2 data-i18n="home.fit.title">Strength and conditioning, built for freediving.</h2>
+        <ul class="list">
+          <li data-i18n-html="home.fit.li1"><b>Workouts</b> for strength, bodyweight and core, HIIT, cardio and mobility, many filmed by me.</li>
+          <li data-i18n-html="home.fit.li2"><b>Build your own</b> from 80+ exercises; the timer runs the sets and the rest.</li>
+          <li data-i18n-html="home.fit.li3"><b>Progress</b>: your weights and best sets, with the next step suggested.</li>
+          <li data-i18n-html="home.fit.li4"><b>Heart rate</b> from your watch or a chest strap, recorded with the workout.</li>
+        </ul>
+        <p class="note" data-i18n="home.fit.note">A strong body holds a relaxed breath.</p>
+      </div>
+      <div class="shots two">
+        <figure><div class="phone"><img src="img/home/fitness-categories.jpg" width="600" height="1304" loading="lazy" data-i18n-alt="home.alt.fitCategories" alt="Fitness: workout categories for strength, bodyweight and core, HIIT, cardio and mobility"></div><figcaption class="cap" data-i18n="home.fit.capWorkouts">Workouts</figcaption></figure>
+        <figure><div class="phone"><img src="img/home/fitness-workout.jpg" width="600" height="1333" loading="lazy" data-i18n-alt="home.alt.fitWorkout" alt="A strength workout running: the pull-up clip, the rest timer and heart rate in the rest"></div><figcaption class="cap" data-i18n="home.fit.capGym">In the gym</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="stop flip" id="insights">
+      <span class="tag">40 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.ins.eyebrow">Insights</p>
+        <h2 data-i18n="home.ins.title">All data points analyzed and visualized.</h2>
+        <p class="body" data-i18n="home.ins.body1">Ready today? What works for you? Am I improving? Am I training too much? The app finds the patterns in your own dives, for example that your hypoxia signs follow short rests, and says so in a sentence.</p>
+        <p class="body" data-i18n="home.ins.body2">Track your cycle if you like, privately or shared with your coach, and see how training felt in each phase.</p>
+        <p class="note" data-i18n="home.ins.note">Logging is only worth it when you use the data.</p>
+        <p class="body small" data-i18n="home.ins.disclaimer">Suggestions from your own logbook, not medical advice.</p>
+      </div>
+      <div class="shots two">
+        <figure><div class="phone"><img src="img/home/insights-overview.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.insOverview" alt="Insights overview: ready for depth, max hold, pool and strength, and pattern cards"></div><figcaption class="cap" data-i18n="home.ins.capOverview">Overview</figcaption></figure>
+        <figure><div class="phone"><img src="img/home/cycle-log.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.insCycle" alt="Cycle log: period, symptoms and how training felt, private by default"></div><figcaption class="cap" data-i18n="home.ins.capCycle">Cycle, opt-in</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="stop" id="watch">
+      <span class="tag">50 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.watch.eyebrow">On the wrist</p>
+        <h2 data-i18n="home.watch.title">Train. The watch measures.</h2>
+        <p class="body" data-i18n="home.watch.body">The Garmin and Apple Watch apps start and end every pool dive on their own, estimate the distance from your dive time and pace, and let you correct it with one press at rest. During static, your heart rate is recorded and you mark each contraction with a press.</p>
+        <ul class="list">
+          <li data-i18n-html="home.watch.garmin"><b>Garmin</b> Descent G1, G2, Mk2 and Mk3, fenix 7 and 8, epix Pro and Forerunner 965: <a href="install-watch.html">install the watch app</a></li>
+          <li data-i18n-html="home.watch.apple"><b>Apple Watch</b>: comes with the iPhone app</li>
+        </ul>
+      </div>
+      <div class="wristrow">
+        <figure><div class="watch"><img src="img/home/garmin-rest.jpg" width="560" height="560" loading="lazy" data-i18n-alt="home.alt.watchGarmin" alt="Garmin watch at rest: 34 m, one lap DNF, rest 0:42, auto start"></div><figcaption class="cap">Garmin Descent</figcaption></figure>
+        <figure><div class="awatch"><img src="img/home/applewatch-auto-dive.jpg" width="416" height="496" loading="lazy" data-i18n-alt="home.alt.watchAuto" alt="Apple Watch at the surface with automatic dive detection"></div><figcaption class="cap" data-i18n="home.watch.capAuto">Auto dive</figcaption></figure>
+        <figure><div class="awatch"><img src="img/home/applewatch-hold.jpg" width="416" height="496" loading="lazy" data-i18n-alt="home.alt.watchHold" alt="Apple Watch hold timer"></div><figcaption class="cap" data-i18n="home.watch.capHold">Hold timer</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="stop flip" id="share">
+      <span class="tag">60 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.share.eyebrow">Share</p>
+        <h2 data-i18n="home.share.title">Your dive, ready for your story.</h2>
+        <ul class="list">
+          <li data-i18n-html="home.share.li1"><b>Share cards</b> for one dive, several dives or a whole pool session, from your own numbers.</li>
+          <li data-i18n-html="home.share.li2"><b>Dive reels</b>: your footage with depth and time on screen.</li>
+          <li data-i18n="home.share.li3">Story or post, your photo or ours, metres or feet.</li>
+        </ul>
+        <p class="note" data-i18n="home.share.note">Ten dives, one card.</p>
+      </div>
+      <div class="shots three">
+        <figure><div class="phone"><img src="img/home/share-editor.jpg" width="600" height="1333" loading="lazy" data-i18n-alt="home.alt.shareEditor" alt="The share editor: pick a layout for the dive, then style and share it"></div><figcaption class="cap" data-i18n="home.share.capPick">Pick a card</figcaption></figure>
+        <figure><div class="sharecard"><img src="img/home/share-card-dive.jpg" width="720" height="1280" loading="lazy" data-i18n-alt="home.alt.shareDive" alt="A share card: one depth dive's profile as a glowing line with the depth and dive time"></div><figcaption class="cap" data-i18n="home.share.capDive">One dive</figcaption></figure>
+        <figure><div class="sharecard"><img src="img/home/share-card-pool.jpg" width="720" height="1280" loading="lazy" data-i18n-alt="home.alt.sharePool" alt="A pool share card: every DNF and swim of the session in a table with distance, time, lap and heart rate"></div><figcaption class="cap" data-i18n="home.share.capSet">The whole set</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="stop" id="coach">
+      <span class="tag">70 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.coach.eyebrow">Remote coaching</p>
+        <h2 data-i18n="home.coach.title">Coached by a person, wherever you dive.</h2>
+        <ul class="list">
+          <li data-i18n="home.coach.li1">Your coach plans your weeks; you see today's session in the app with the target effort.</li>
+          <li data-i18n="home.coach.li2">After each session you report effort, mental load and any hypoxia signs, and attach the dives.</li>
+          <li data-i18n="home.coach.li3">Coaches use the portal: build an exercise library, work from templates, send plans, see their athletes' logged sessions and keep track of billing.</li>
+        </ul>
+        <p class="note" data-i18n="home.coach.note">Effort said 7. Hypoxia said stop. That's why I ask for both.</p>
+        <p class="body" data-i18n-html="home.coach.private">Want me as your coach? Private coaching and courses are on <a href="https://apnea-advantage.com">apnea-advantage.com</a>.</p>
+        <div class="ctas">
+          <a class="btn ghost" href="https://coach.element08.io" data-i18n="home.coach.ctaPortal">Open the coach portal</a>
+          <a class="btn ghost" href="https://apnea-advantage.com" data-i18n="home.coach.ctaPhilipp">Coaching with Philipp</a>
+        </div>
+      </div>
+      <div class="shots web">
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>coach.element08.io</span></div><img src="img/home/coach-feed.jpg" width="1400" height="875" loading="lazy" data-i18n-alt="home.alt.coachFeed" alt="Coach activity feed: new PBs, remarks to read, hard sessions, and each athlete's reports with effort and hypoxia"></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i><span data-i18n="home.coach.barPlans">Plan overview</span></div><img src="img/home/coach-plans.jpg" width="1400" height="875" loading="lazy" data-i18n-alt="home.alt.coachPlans" alt="Every athlete's plan on one timeline, weeks coloured by how they went"></figure>
+      </div>
+    </section>
+
+    <section class="stop flip" id="analyze">
+      <span class="tag">80 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.an.eyebrow">The analyzer</p>
+        <h2 data-i18n="home.an.title">Your whole history on a big screen.</h2>
+        <p class="body" data-i18n="home.an.body">Open your logbook in the browser: analyze and compare dives, compare seasons, and use all your logged data to find patterns in the playground.</p>
+        <p class="note" data-i18n="home.an.note">Your data stays in your browser.</p>
+        <div class="ctas"><a class="btn ghost" href="https://analyze.element08.io" data-i18n="home.an.cta">Try it with demo data</a></div>
+      </div>
+      <div class="shots web">
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>analyze.element08.io</span></div><img src="img/home/analyzer-progress.jpg" width="1400" height="875" loading="lazy" data-i18n-alt="home.alt.anProgress" alt="Analyzer progress page: deepest dive, longest hold, PB timeline and discipline progression"></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i><span data-i18n="home.an.barSeasons">Compare seasons</span></div><img src="img/home/analyzer-seasons.jpg" width="1400" height="875" loading="lazy" data-i18n-alt="home.alt.anSeasons" alt="Comparing the last 12 weeks with the 12 before"></figure>
+      </div>
+    </section>
+
+    <section class="stop" id="learn">
+      <span class="tag">90 m</span>
+      <div>
+        <p class="eyebrow" data-i18n="home.learn.eyebrow">Courses and programs</p>
+        <h2 data-i18n="home.learn.title">Learn from the person who wrote the program.</h2>
+        <p class="body" data-i18n="home.learn.body">Every drill is filmed and explained by me: what it trains, when to use it, and what to feel.</p>
+        <ul class="list">
+          <li data-i18n-html="home.learn.li1"><b>Equalization</b>, from the theory to the mouthfill</li>
+          <li data-i18n-html="home.learn.li2"><b>DNF technique</b>, surface and underwater drills</li>
+          <li data-i18n-html="home.learn.li3"><b>Your Path</b>, a 20-stage program from first breath-hold to depth</li>
+          <li data-i18n-html="home.learn.li4"><b>Guided sessions</b> for breathing, relaxation, CO₂ and O₂</li>
+        </ul>
+      </div>
+      <figure><img class="photo" src="img/home/philipp-dnf.jpg" width="1400" height="962" loading="lazy" data-i18n-alt="home.alt.learnPhoto" alt="Philipp swimming dynamic no fins underwater"></figure>
+    </section>
   </div>
 
-  <!-- ── Features ────────────────────────────────────────────────────── -->
-  <section id="features">
-    <div class="container">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="features.header">Features</span></div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-title" data-i18n="features.f1.title">Free Session Builder</div>
-          <div class="feature-desc" data-i18n="features.f1.desc">CO2 and O2 tables, breathwork mode, custom rest/hold/recover blocks with full audio announcements.</div>
-        </div>
-
-        <div class="feature-card amber">
-          <div class="feature-title" data-i18n="features.f2.title">Logbook</div>
-          <div class="feature-desc" data-i18n="features.f2.desc">Every session saved with SpO2/HR charts, block timeline, contractions, and personal notes. Import dive logs from several dive computer brands.</div>
-        </div>
-
-        <div class="feature-card green">
-          <div class="feature-title" data-i18n="features.f3.title">Training Plans & Season Planning</div>
-          <div class="feature-desc" data-i18n="features.f3.desc">Follow structured programs from beginner to advanced, or build your own season plan with periodized phases for competition prep.</div>
-        </div>
-
-        <div class="feature-card white">
-          <div class="feature-title" data-i18n="features.f4.title">Insights & Analytics</div>
-          <div class="feature-desc" data-i18n="features.f4.desc">Hold time trends, depth bands, SpO2 exposure zones, and live SpO2, HR, and PI readings via Bluetooth oximeter. Detailed analysis after every session.</div>
-        </div>
-      </div>
+  <section class="themes" aria-label="Themes" data-i18n-aria="home.themes.aria">
+    <div>
+      <p class="eyebrow" data-i18n="home.themes.eyebrow">Ten themes</p>
+      <h2 data-i18n="home.themes.title">Never get bored with the visuals.</h2>
+      <p class="body" data-i18n="home.themes.body">Dark, light, playful or modern: choose your fit and colour.</p>
+      <div class="chips"><span>Clean</span><span>Chalk</span><span>Chalk Dark</span><span>Titanium</span><span>Ocean</span><span>Pink</span><span>Ink and Paper</span><span>Block Arcade</span><span data-i18n="home.themes.more">and more</span></div>
+    </div>
+    <div class="shots two">
+      <figure><div class="phone crop"><img src="img/home/logbook-month-clean.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.themeClean" alt="The month calendar in the light Clean theme"></div><figcaption class="cap">Clean</figcaption></figure>
+      <figure><div class="phone crop"><img src="img/home/logbook-month-dark.jpg" width="540" height="1174" loading="lazy" data-i18n-alt="home.alt.themeDark" alt="The same calendar in Chalk Dark"></div><figcaption class="cap">Chalk Dark</figcaption></figure>
     </div>
   </section>
+</div>
 
-  <!-- ── Web Analyzer ───────────────────────────────────────────────── -->
-  <section id="analyzer">
-    <div class="container">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="analyzer.header">Web Analyzer</span></div>
-
-      <div class="analyzer-card">
-        <div class="analyzer-card-text">
-          <div class="analyzer-card-label" data-i18n="analyzer.label">Companion tool</div>
-          <div class="analyzer-card-title" data-i18n="analyzer.title">Analyze your data in the browser</div>
-          <p class="analyzer-card-desc" data-i18n="analyzer.desc">
-            Export a backup from the app, drop the file into the web analyzer, and explore your training across seasons: cross-cut by mode, build custom charts, compare dives side by side. Runs entirely in your browser. Your data never leaves your machine.
-          </p>
-        </div>
-        <a href="https://analyze.element08.io" class="analyzer-card-btn">
-          analyze.element08.io ↗
-        </a>
+<section class="surfaceband" id="get">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" data-i18n="home.get.eyebrow">Back to the surface</p>
+      <h2 data-i18n="home.get.title">Start logging, coach yourself, or bring in a coach.</h2>
+      <p data-i18n="home.get.body">Free to start. Pro adds full Insights, every course and unlimited programs.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://apps.apple.com/app/id6762002010">App Store</a>
+        <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.apneaadvantage.element08">Google Play</a>
+        <a class="btn ghost" href="install-watch.html" data-i18n="home.cta.garmin">Garmin watch app</a>
       </div>
+      <p class="small" data-i18n="home.get.watches">Apple Watch comes with the iPhone app. The Garmin app installs on Descent, fenix, epix Pro and Forerunner 965 watches in a few minutes.</p>
     </div>
-  </section>
-
-  <!-- ── For Coaches ─────────────────────────────────────────────────── -->
-  <section id="coaches">
-    <div class="container">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="coaches.header">For Coaches</span></div>
-
-      <div class="analyzer-card">
-        <div class="analyzer-card-text">
-          <div class="analyzer-card-label" data-i18n="coaches.label">Coach portal</div>
-          <div class="analyzer-card-title" data-i18n="coaches.title">Build and assign training plans</div>
-          <p class="analyzer-card-desc" data-i18n="coaches.desc">
-            Create training and season plans in your browser, assign them to your athletes, and follow their progress as they train. No spreadsheets, works on any device.
-          </p>
-        </div>
-        <a href="https://coach.element08.io" class="analyzer-card-btn">
-          coach.element08.io ↗
-        </a>
-      </div>
+    <div>
+      <p class="note" data-i18n="home.get.note">See you in the water. Philipp</p>
+      <p class="hw" data-i18n="home.get.hw">A depth computer and an EQ trainer are in development. They will join the app when they're ready.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ── Screenshots ─────────────────────────────────────────────────── -->
-  <section id="screenshots">
-    <div class="container">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="screenshots.header">Preview</span></div>
-
-      <div class="screenshots-viewport">
-        <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous screenshots">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-
-        <div class="screenshots">
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-timer.jpg" alt="Live session with oximeter" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.live">Live Session</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-dive.jpg" alt="Dive detail with depth profile" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.dive">Dive Detail</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-builder.jpg" alt="Session builder" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.builder">Session Builder</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-insights.jpg" alt="Insights and analytics" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.insights">Insights</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-path.jpg" alt="Your Path training plan" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.path">Your Path</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-logbook.jpg" alt="Training log" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.log">Training Log</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-hold.jpg" alt="Hold detail with SpO2 chart" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.hold">Hold Detail</div>
-        </div>
-        <div class="screenshot-wrap">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <img src="img/screen-season.jpg" alt="Season plan" loading="lazy">
-          </div>
-          <div class="screenshot-label" data-i18n="shot.season">Season Plan</div>
-        </div>
-        </div>
-
-        <button class="carousel-arrow carousel-next" type="button" aria-label="Next screenshots">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Roadmap ─────────────────────────────────────────────────────────── -->
-  <section id="roadmap">
-    <div class="container">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="roadmap.header">Roadmap</span></div>
-      <p class="roadmap-intro" data-i18n="roadmap.intro">App plus dedicated hardware, built to work together. Here is where each part of the system stands today.</p>
-
-      <div class="roadmap-list">
-        <div class="roadmap-item">
-          <div class="roadmap-row">
-            <h3 class="roadmap-name" data-i18n="roadmap.app.name">App</h3>
-            <span class="roadmap-stage" data-i18n="roadmap.app.stage">Released</span>
-          </div>
-          <p class="roadmap-desc" data-i18n="roadmap.app.desc">Training, logbook, analytics, and dive-computer import.</p>
-          <div class="roadmap-bar"><div class="roadmap-fill" style="width:100%"></div></div>
-        </div>
-
-        <div class="roadmap-item">
-          <div class="roadmap-row">
-            <h3 class="roadmap-name" data-i18n="roadmap.eq.name">EQ Tool</h3>
-            <span class="roadmap-stage" data-i18n="roadmap.eq.stage">Prototype 90%</span>
-          </div>
-          <p class="roadmap-desc" data-i18n="roadmap.eq.desc">A dedicated equalization trainer.</p>
-          <div class="roadmap-bar"><div class="roadmap-fill" style="width:68%"></div></div>
-        </div>
-
-        <div class="roadmap-item">
-          <div class="roadmap-row">
-            <h3 class="roadmap-name" data-i18n="roadmap.computer.name">Depth &amp; Pool Computer</h3>
-            <span class="roadmap-stage" data-i18n="roadmap.computer.stage">Design</span>
-          </div>
-          <p class="roadmap-desc" data-i18n="roadmap.computer.desc">Wearable dive tracking built for freedivers.</p>
-          <div class="roadmap-bar"><div class="roadmap-fill" style="width:40%"></div></div>
-        </div>
-
-        <div class="roadmap-item">
-          <div class="roadmap-row">
-            <h3 class="roadmap-name" data-i18n="roadmap.oximeter.name">Oximeter</h3>
-            <span class="roadmap-stage" data-i18n="roadmap.oximeter.stage">Planning</span>
-          </div>
-          <p class="roadmap-desc" data-i18n="roadmap.oximeter.desc">Live blood-oxygen and heart rate during breath-hold.</p>
-          <div class="roadmap-bar"><div class="roadmap-fill" style="width:20%"></div></div>
-        </div>
-      </div>
-
-      <p class="roadmap-scale" data-i18n="roadmap.scale">Planning &rarr; Design &rarr; Prototype &rarr; Beta &rarr; Released</p>
-    </div>
-  </section>
-
-  <!-- ── FAQ ─────────────────────────────────────────────────────────── -->
-  <section id="faq">
-    <div class="container">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="faq.header">FAQ</span></div>
-
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary data-i18n="faq.q1.q">Which oximeters does the app support?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q1.a">
-            <p>
-              ELEMENT | 08 talks to any device that speaks the standard Bluetooth
-              <strong>Heart Rate Service (0x180D)</strong> for HR alone, or the standard
-              <strong>PLX Continuous / Spot-Check service (0x1822)</strong> for SpO2 + HR.
-            </p>
-            <p>
-              On top of the standards, custom framings are supported for:
-              <strong>BerryMed</strong>, <strong>Nonin 3230</strong>,
-              <strong>Viatom / Wellue / CheckMe</strong>, the
-              <strong>Masimo MightySat</strong>, and
-              <strong>Nordic UART</strong> devices including <strong>BCI</strong> and
-              <strong>Viatom PF-10AW / Vibeat</strong>. A HealthTree framing is also
-              handled.
-            </p>
-            <p>
-              If your device is not on the list, the BLE Analyzer (next question) will
-              usually still pick it up automatically by trying every known parser
-              against the incoming frames.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q2.q">What can I do if my oximeter is not recognized?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q2.a">
-            <p>
-              Open <strong>Settings → Devices → BLE Analyzer</strong>, switch on your
-              oximeter, and tap <em>Scan Device</em>. The analyzer captures every
-              notify characteristic the device advertises and runs every known parser
-              against the live frames.
-            </p>
-            <p>
-              After a few seconds tap <strong>Share Scan List</strong> and send it to
-              support. Many of the formats above were added this way.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q3.q">Which dive computers are supported?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q3.a">
-            <p>
-              FIT import covers the <strong>Garmin Descent</strong> family
-              (G1, G2, Mk1, Mk3, Mk3i). Suunto is supported via both <strong>FIT</strong>
-              and the older <strong>SML</strong> (DM5) export, so D4i and D6i both work.
-              <strong>Shearwater</strong> and <strong>Oceanic</strong> computers are
-              expected to work via <strong>UDDF</strong> but this path is currently
-              untested, so get in touch if you have one to try. A generic dive-computer
-              <strong>CSV</strong> import is also available for anything else with a
-              time + depth column.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q4.q">Can I import my existing dive history in bulk?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q4.a">
-            <p>
-              Each file is imported one at a time today. The good news: a single
-              FIT / SML / UDDF file can carry multiple sessions, and the parser will
-              expand them into separate logbook entries.
-            </p>
-            <p>
-              From Garmin Connect you can either export individual activities
-              (one .fit each) or request the full account data export and import each
-              .fit from the unzipped archive. Multi-file selection is on the roadmap.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q5.q">Where is my data stored, and is it private?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q5.a">
-            <p>
-              All of it stays on your device. Your dives, holds, SpO2 traces, plans,
-              and notes are never uploaded to any ELEMENT | 08 server. The only network
-              traffic the app makes is to RevenueCat (to check your subscription state
-              when you open the paywall) and to Expo (to fetch over-the-air JS updates).
-            </p>
-            <p>
-              Backups go where you send them: Files, AirDrop, email, or your own cloud
-              of choice. See the full Privacy Policy for the exact list.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q6.q">Do I need a Bluetooth oximeter to use the app?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q6.a">
-            <p>
-              No. The breath-hold timer, custom tables, breathwork, guided sessions,
-              season plans, and dive-computer logbook all work without any BLE
-              hardware. An oximeter adds live SpO2, heart rate, and PI to the session
-              timeline and unlocks post-session SpO2 analysis. Everything else is
-              unaffected.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q7.q">How is a hang detected on a depth profile?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q7.a">
-            <p>
-              A hang is a stationary segment in the depth profile where you hold
-              depth. A sliding window scans the profile and a sample only counts as
-              stationary if (a) it does not jump suddenly relative to the previous
-              sample, (b) the depth range inside the window stays under the
-              wave-oscillation tolerance, and (c) the linear slope through the window
-              is close to zero.
-            </p>
-            <p>
-              Short stationary runs during a continuous ascent or descent are
-              kick-glide rhythm and are dropped automatically. Only directional
-              turnarounds (descent into the run, ascent out of it, or vice versa) are
-              kept. A hang whose average depth is within 2 m of your deepest point is
-              classified as a <strong>bottom hang</strong>; everything else is an
-              <strong>off-bottom hang</strong>. Phase times (descent, hang, ascent)
-              are split on the first and last detected hang.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q8.q">How are descent and ascent speed calculated?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q8.a">
-            <p>
-              Each is an <strong>average vertical speed for the moving part of the
-              dive</strong>: the depth covered divided by the time spent moving, with
-              any <strong>bottom hang excluded</strong>. The dive is split into
-              descent, hang, and ascent (see the hang question above), so a pause at
-              depth never makes your descent or ascent look artificially slow.
-            </p>
-            <p>
-              When your dive computer records its own per-second vertical-speed values
-              (for example Garmin), the app averages those across the moving samples.
-              Otherwise it uses max depth divided by the phase time. For manually
-              entered dives it uses the descent / ascent time (or speed) you logged,
-              falling back to an estimate if you logged neither.
-            </p>
-            <p>
-              Because the bottom hang is removed, these speeds can read slightly faster
-              than a simple "depth over time-to-the-bottom" worked out by hand. That is
-              intentional and reflects how fast you were actually moving.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q9.q">What is the pool dive merge function?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q9.a">
-            <p>
-              Sometimes a long pool attempt surfaces briefly mid-attempt and the watch
-              splits it into two consecutive dives. The merge function combines them
-              back into a single continuous record.
-            </p>
-            <p>
-              Open the session, pick a dive, and choose <strong>Merge with next</strong>.
-              The surface interval between the two becomes part of the total dive
-              time. Distance and lap times concatenate; contractions are time-shifted
-              into the merged timeline; HR is linearly interpolated across the break
-              so the chart stays coherent. The original dives' metadata follows the
-              first dive (discipline, lung volume, rating, remarks).
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q10.q">Is the app free?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q10.a">
-            <p>
-              The core app is free, with no mandatory subscription. Optional Pro
-              features unlock advanced analytics, additional custom training programs,
-              and the full guided-session library. You can train seriously on the
-              free tier.
-            </p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q11.q">Is it safe to do breath-hold training at home with the app?</summary>
-          <div class="faq-answer" data-i18n-html="faq.q11.a">
-            <p>
-              <strong>Dry breath-hold training</strong> (sitting still, no water) can
-              be done at home and is what the timer, tables, and breathwork modes are
-              built for. Even so, do not push to your absolute limits on dry without
-              a buddy present.
-            </p>
-            <p>
-              <strong>Never train in or near water alone</strong>. Breath-hold
-              training in water carries real risks including blackout, and always
-              requires a trained buddy supervising you directly at arm's length.
-              ELEMENT | 08 supports your training. It does not replace certified
-              instruction or medical advice.
-            </p>
-            <p>
-              Full list of contraindications and safety guidance:
-              <a href="safety.html"><strong>Safety &amp; Contraindications</strong></a>.
-            </p>
-          </div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Download ────────────────────────────────────────────────────── -->
-  <section id="download">
-    <div class="container download-section">
-      <div class="section-header"><span class="slash">//</span> <span data-i18n="download.header">Download</span></div>
-
-      <div class="download-buttons">
-        <a
-          href="https://play.google.com/store/apps/details?id=com.apneaadvantage.element08"
-          target="_blank"
-          rel="noopener"
-          class="btn btn-primary"
-        >
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.807 1.626a1 1 0 010 1.732l-2.807 1.626L15.206 12l2.492-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
-          Google Play
-        </a>
-        <a
-          href="https://apps.apple.com/app/id6762002010"
-          target="_blank"
-          rel="noopener"
-          class="btn btn-primary"
-        >
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          App Store
-        </a>
-      </div>
-      <p class="coming-soon"><span class="dot"></span><span data-i18n="download.note">Now on the App Store and Google Play.</span></p>
-
-      <!-- The watch app cannot live in any store (Garmin does not list
-           freediving apps), so the ONLY route to it is this link. Buried in the
-           footer it was effectively invisible. -->
-      <p class="watch-cta">
-        <!-- Removes itself if the file is not there, so a missing asset is a
-             missing picture rather than a broken-image icon on the home page. -->
-        <img
-          src="img/watch-mk3i.png"
-          alt="ELEMENT | 08 running on a Garmin Descent Mk3i"
-          width="92"
-          height="92"
-          loading="lazy"
-          onerror="this.remove()"
-        >
-        <span>
-          Training with a Garmin Descent or fenix?
-          <a href="install-watch.html">Install the watch app</a>
-        </span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ── Footer ──────────────────────────────────────────────────────── -->
-  <footer class="site-footer">
-    <div class="container">
-      <ul class="footer-links">
-        <li><a href="install-watch.html">Install on Garmin</a></li>
-        <li><a href="import-dive-computer.html">Import dives</a></li>
-        <li><a href="safety.html" data-i18n="footer.safety">Safety &amp; Contraindications</a></li>
-        <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
-        <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
-        <li><a href="impressum.html" data-i18n="footer.impressum">Impressum</a></li>
-      </ul>
-      <p class="footer-copy" data-i18n-html="footer.copy">&copy; 2026 ELEMENT | 08. All rights reserved.</p>
-    </div>
+<div class="wrap">
+  <footer>
+    <ul>
+      <li><a href="pricing.html" data-i18n="footer.pricing">Pricing</a></li>
+      <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="install-watch.html" data-i18n="footer.install">Install on Garmin</a></li>
+      <li><a href="import-dive-computer.html" data-i18n="footer.import">Import dives</a></li>
+      <li><a href="safety.html" data-i18n="footer.safety">Safety &amp; Contraindications</a></li>
+      <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+      <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
+      <li><a href="impressum.html" data-i18n="footer.impressum">Impressum</a></li>
+    </ul>
+    <p data-i18n-html="footer.copy">&copy; 2026 ELEMENT | 08. All rights reserved.</p>
   </footer>
+</div>
 
-  <script src="i18n.js"></script>
-  <script>
-    (function () {
-      document.querySelectorAll('.screenshots-viewport').forEach(function (viewport) {
-        var scroller = viewport.querySelector('.screenshots');
-        var prev = viewport.querySelector('.carousel-prev');
-        var next = viewport.querySelector('.carousel-next');
-        if (!scroller || !prev || !next) return;
-
-        function step() {
-          var card = scroller.querySelector('.screenshot-wrap');
-          if (!card) return scroller.clientWidth * 0.8;
-          var styles = getComputedStyle(scroller);
-          var gap = parseInt(styles.columnGap || styles.gap, 10) || 24;
-          return card.offsetWidth + gap;
-        }
-
-        function update() {
-          var max = scroller.scrollWidth - scroller.clientWidth;
-          if (max <= 1) {
-            viewport.classList.add('no-overflow');
-            return;
-          }
-          viewport.classList.remove('no-overflow');
-          prev.classList.toggle('is-disabled', scroller.scrollLeft <= 1);
-          next.classList.toggle('is-disabled', scroller.scrollLeft >= max - 1);
-        }
-
-        prev.addEventListener('click', function () {
-          scroller.scrollBy({ left: -step(), behavior: 'smooth' });
-        });
-        next.addEventListener('click', function () {
-          scroller.scrollBy({ left: step(), behavior: 'smooth' });
-        });
-        scroller.addEventListener('scroll', update, { passive: true });
-        window.addEventListener('resize', update);
-        update();
-      });
-    })();
-  </script>
-
+<script src="i18n.js"></script>
+<script>
+  // Anchors of the old homepage, still linked from outside: the FAQ moved to its own page.
+  (function () {
+    var moved = { '#faq': 'faq.html', '#download': '#get', '#features': '#four', '#coaches': '#coach', '#analyzer': '#analyze' };
+    var to = moved[location.hash];
+    if (to) location.replace(to);
+  })();
+</script>
 </body>
 </html>

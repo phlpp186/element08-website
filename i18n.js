@@ -45,7 +45,10 @@
   // <title> uses data-i18n (textContent); the meta description uses
   // data-i18n-content (sets the content attribute) — so each page declares its
   // own keys even though all pages share one <lang>.json.
-  var orig = { text: {}, html: {}, content: {} };
+  // Screenshots and landmarks carry text in attributes: data-i18n-alt sets alt,
+  // data-i18n-aria sets aria-label.
+  var ATTRS = [{ tag: 'alt', attr: 'alt' }, { tag: 'aria', attr: 'aria-label' }];
+  var orig = { text: {}, html: {}, content: {}, alt: {}, aria: {} };
   function snapshot() {
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       orig.text[el.getAttribute('data-i18n')] = el.textContent;
@@ -55,6 +58,11 @@
     });
     document.querySelectorAll('[data-i18n-content]').forEach(function (el) {
       orig.content[el.getAttribute('data-i18n-content')] = el.getAttribute('content');
+    });
+    ATTRS.forEach(function (a) {
+      document.querySelectorAll('[data-i18n-' + a.tag + ']').forEach(function (el) {
+        orig[a.tag][el.getAttribute('data-i18n-' + a.tag)] = el.getAttribute(a.attr);
+      });
     });
   }
 
@@ -73,6 +81,13 @@
       var k = el.getAttribute('data-i18n-content');
       var v = (dict && dict[k] != null) ? dict[k] : orig.content[k];
       if (v != null) el.setAttribute('content', v);
+    });
+    ATTRS.forEach(function (a) {
+      document.querySelectorAll('[data-i18n-' + a.tag + ']').forEach(function (el) {
+        var k = el.getAttribute('data-i18n-' + a.tag);
+        var v = (dict && dict[k] != null) ? dict[k] : orig[a.tag][k];
+        if (v != null) el.setAttribute(a.attr, v);
+      });
     });
   }
 

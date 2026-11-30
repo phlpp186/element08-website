@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title data-i18n="faq.meta.title">FAQ: ELEMENT | 08</title>
+  <meta name="description" data-i18n-content="faq.meta.desc" content="Answers about ELEMENT | 08: oximeters, dive computers and import, where your data is stored, how hangs and speeds are worked out, pricing and safety.">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/">ELEMENT<b>|</b>08</a>
+    <nav aria-label="Main" data-i18n-aria="nav.aria">
+      <a href="index.html#log" data-i18n="nav.logbook">Logbook</a>
+      <a href="index.html#train" data-i18n="nav.training">Training</a>
+      <a href="index.html#fitness" data-i18n="nav.fitness">Fitness</a>
+      <a href="index.html#watch" data-i18n="nav.watch">Watch</a>
+      <a href="index.html#coach" data-i18n="nav.coaching">Coaching</a>
+      <a href="index.html#analyze" data-i18n="nav.analyze">Analyzer</a>
+      <a href="faq.html" aria-current="page" data-i18n="nav.faq">FAQ</a>
+      <a href="index.html#get" data-i18n="nav.get">Get the app</a>
+    </nav>
+    <select id="lang-select" class="lang-select" aria-label="Language"></select>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <p class="eyebrow" data-i18n="faq.header">FAQ</p>
+      <h1 data-i18n="faq.title">Questions and answers</h1>
+      <p class="body" data-i18n-html="faq.intro">Something missing? Write to <a href="mailto:apnea.advantage@gmail.com">apnea.advantage@gmail.com</a>.</p>
+    </section>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary data-i18n="faq.q1.q">Which oximeters does the app support?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q1.a">
+          <p>
+            ELEMENT | 08 talks to any device that speaks the standard Bluetooth
+            <strong>Heart Rate Service (0x180D)</strong> for HR alone, or the standard
+            <strong>PLX Continuous / Spot-Check service (0x1822)</strong> for SpO2 + HR.
+          </p>
+          <p>
+            On top of the standards, custom framings are supported for:
+            <strong>BerryMed</strong>, <strong>Nonin 3230</strong>,
+            <strong>Viatom / Wellue / CheckMe</strong>, the
+            <strong>Masimo MightySat</strong>, and
+            <strong>Nordic UART</strong> devices including <strong>BCI</strong> and
+            <strong>Viatom PF-10AW / Vibeat</strong>. A HealthTree framing is also
+            handled.
+          </p>
+          <p>
+            If your device is not on the list, the BLE Analyzer (next question) will
+            usually still pick it up automatically by trying every known parser
+            against the incoming frames.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q2.q">What can I do if my oximeter is not recognized?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q2.a">
+          <p>
+            Open <strong>Settings → Devices → BLE Analyzer</strong>, switch on your
+            oximeter, and tap <em>Scan Device</em>. The analyzer captures every
+            notify characteristic the device advertises and runs every known parser
+            against the live frames.
+          </p>
+          <p>
+            After a few seconds tap <strong>Share Scan List</strong> and send it to
+            support. Many of the formats above were added this way.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q3.q">Which dive computers are supported?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q3.a">
+          <p>
+            Garmin Descent watches (G1, G2, Mk1, Mk2, Mk3 and Mk3i) are read from their
+            <strong>FIT</strong> files. Suunto works through <strong>FIT</strong> and the older
+            <strong>SML</strong> (DM5) export, so the D4i and D6i both work.
+          </p>
+          <p>
+            <strong>UDDF</strong>, <strong>Subsurface XML</strong> and a generic <strong>CSV</strong>
+            (a time and a depth column) cover most other computers. Cressi, Mares, Shearwater and
+            others go through the free Subsurface program: the steps are on
+            <a href="import-dive-computer.html">Import dives</a>.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q4.q">Can I import my existing dive history in bulk?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q4.a">
+          <p>
+            Yes. In the import screen you can pick several files at once, and a single FIT, SML,
+            UDDF or Subsurface file can carry several sessions: each one becomes its own logbook
+            entry.
+          </p>
+          <p>
+            From Garmin Connect you can export single activities (one .fit each) or request the
+            full account data export and pick the .fit files from the unzipped archive.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q5.q">Where is my data stored, and is it private?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q5.a">
+          <p>
+            Your logbook, photos and settings live on your phone, and the whole app works without
+            an account. With a free account you can turn on <strong>cloud backup</strong> (Pro) and
+            <strong>coaching</strong>. That data is stored on our server in the EU (Supabase,
+            Frankfurt), and a coach only sees what you report or attach. Cycle data never goes into
+            a backup and reaches a coach only if you choose to share it.
+          </p>
+          <p>
+            The app has no analytics, no ads and no tracking. Every service it talks to is listed
+            in the <a href="privacy.html">Privacy Policy</a>.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q6.q">Do I need a Bluetooth oximeter to use the app?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q6.a">
+          <p>
+            No. The breath-hold timer, custom tables, breathwork, guided sessions,
+            season plans, and dive-computer logbook all work without any BLE
+            hardware. An oximeter adds live SpO2, heart rate, and PI to the session
+            timeline and unlocks post-session SpO2 analysis. Everything else is
+            unaffected.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q7.q">How is a hang detected on a depth profile?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q7.a">
+          <p>
+            A hang is a stationary segment in the depth profile where you hold
+            depth. A sliding window scans the profile and a sample only counts as
+            stationary if (a) it does not jump suddenly relative to the previous
+            sample, (b) the depth range inside the window stays under the
+            wave-oscillation tolerance, and (c) the linear slope through the window
+            is close to zero.
+          </p>
+          <p>
+            Short stationary runs during a continuous ascent or descent are
+            kick-glide rhythm and are dropped automatically. Only directional
+            turnarounds (descent into the run, ascent out of it, or vice versa) are
+            kept. A hang whose average depth is within 5 m of your deepest point is
+            classified as a <strong>bottom hang</strong>; everything else is an
+            <strong>off-bottom hang</strong>. Phase times (descent, hang, ascent)
+            are split on the first and last detected hang.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q8.q">How are descent and ascent speed calculated?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q8.a">
+          <p>
+            Each is an <strong>average vertical speed for the moving part of the
+            dive</strong>: the depth covered divided by the time spent moving, with
+            any <strong>bottom hang excluded</strong>. The dive is split into
+            descent, hang, and ascent (see the hang question above), so a pause at
+            depth never makes your descent or ascent look artificially slow.
+          </p>
+          <p>
+            When your dive computer records its own per-second vertical-speed values
+            (for example Garmin), the app averages those across the moving samples.
+            Otherwise it uses max depth divided by the phase time. For manually
+            entered dives it uses the descent / ascent time (or speed) you logged,
+            falling back to an estimate if you logged neither.
+          </p>
+          <p>
+            Because the bottom hang is removed, these speeds can read slightly faster
+            than a simple "depth over time-to-the-bottom" worked out by hand. That is
+            intentional and reflects how fast you were actually moving.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q9.q">What is the pool dive merge function?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q9.a">
+          <p>
+            Sometimes a long pool attempt surfaces briefly mid-attempt and the watch
+            splits it into two consecutive dives. The merge function combines them
+            back into a single continuous record.
+          </p>
+          <p>
+            Open the session, pick a dive, and choose <strong>Merge with next</strong>.
+            The surface interval between the two becomes part of the total dive
+            time. Distance and lap times concatenate; contractions are time-shifted
+            into the merged timeline; HR is linearly interpolated across the break
+            so the chart stays coherent. The original dives' metadata follows the
+            first dive (discipline, lung volume, rating, remarks).
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q10.q">Is the app free?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q10.a">
+          <p>
+            The core app is free, with no mandatory subscription. Optional Pro
+            features unlock advanced analytics, additional custom training programs,
+            and the full guided-session library. You can train seriously on the
+            free tier.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary data-i18n="faq.q11.q">Is it safe to do breath-hold training at home with the app?</summary>
+        <div class="faq-answer" data-i18n-html="faq.q11.a">
+          <p>
+            <strong>Dry breath-hold training</strong> (sitting still, no water) can
+            be done at home and is what the timer, tables, and breathwork modes are
+            built for. Even so, do not push to your absolute limits on dry without
+            a buddy present.
+          </p>
+          <p>
+            <strong>Never train in or near water alone</strong>. Breath-hold
+            training in water carries real risks including blackout, and always
+            requires a trained buddy supervising you directly at arm's length.
+            ELEMENT | 08 supports your training. It does not replace certified
+            instruction or medical advice.
+          </p>
+          <p>
+            Full list of contraindications and safety guidance:
+            <a href="safety.html"><strong>Safety &amp; Contraindications</strong></a>.
+          </p>
+        </div>
+      </details>
+    </div>
+  </main>
+</div>
+
+<div class="wrap">
+  <footer>
+    <ul>
+      <li><a href="pricing.html" data-i18n="footer.pricing">Pricing</a></li>
+      <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="install-watch.html" data-i18n="footer.install">Install on Garmin</a></li>
+      <li><a href="import-dive-computer.html" data-i18n="footer.import">Import dives</a></li>
+      <li><a href="safety.html" data-i18n="footer.safety">Safety &amp; Contraindications</a></li>
+      <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+      <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
+      <li><a href="impressum.html" data-i18n="footer.impressum">Impressum</a></li>
+    </ul>
+    <p data-i18n-html="footer.copy">&copy; 2026 ELEMENT | 08. All rights reserved.</p>
+  </footer>
+</div>
+
+<script src="i18n.js"></script>
+</body>
+</html>
