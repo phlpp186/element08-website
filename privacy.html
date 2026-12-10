@@ -44,7 +44,7 @@
 
   <div class="container legal" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: November 2, 2026</p>
+    <p class="last-updated">Last updated: December 10, 2026</p>
     <p class="last-updated">Deutsche Fassung: <a href="datenschutz.html" hreflang="de" lang="de">Datenschutzerkl&auml;rung</a></p>
 
     <p>ELEMENT | 08 ("the App") is a freediving training and logging application. The App works fully offline and needs no account; an <strong>optional</strong> free account adds cloud backup and coach&harr;athlete features. This policy explains what data we collect, how it is used, where it is stored, and your rights under the EU General Data Protection Regulation (GDPR).</p>
@@ -60,6 +60,7 @@
       <li><strong>Dive logs:</strong> Imported from FIT/Garmin (and other supported) files you select, including the GPS position your dive computer recorded, if any. Parsed and stored locally.</li>
       <li><strong>Heart rate and oximeter data:</strong> SpO2, heart rate, and perfusion index readings from a pulse oximeter paired over Bluetooth Low Energy (BLE), heart rate from a Bluetooth heart-rate strap or a watch broadcasting its heart rate during a workout, and heart rate recorded by a connected watch (see <em>Watch Apps</em> below) or contained in a dive-computer file you import. Stored locally as part of your training session.</li>
       <li><strong>Cycle tracking:</strong> only if you turn it on; see <em>Cycle Tracking</em> below.</li>
+      <li><strong>Apple Health / Health Connect:</strong> sleep, heart rate variability, resting heart rate and workouts, only if you connect it; see <em>Apple Health &amp; Health Connect</em> below.</li>
       <li><strong>App settings:</strong> Theme, audio preferences, units, and other configuration. Stored locally.</li>
     </ul>
 
@@ -84,9 +85,21 @@
       <li><strong>Your control:</strong> switching sharing off, turning cycle tracking off, or using <em>Delete all cycle data</em> removes the copy on our server as well. <em>Delete all cycle data</em> also erases every cycle entry on your device.</li>
     </ul>
 
+    <h2>APPLE HEALTH &amp; HEALTH CONNECT</h2>
+    <p>You can connect the App to <strong>Apple Health</strong> (iPhone) or <strong>Health Connect</strong> (Android) to see your nights next to your training. This is optional. Sleep, heart rate variability and resting heart rate are <strong>health data</strong>, a special category of personal data under Art.&nbsp;9 GDPR, so they stay on your phone:</p>
+    <ul>
+      <li><strong>Off until you turn it on:</strong> nothing is read until you connect under Settings &rsaquo; Your body &rsaquo; Apple Health (or Health Connect) and allow it in your phone's permission sheet. You choose what is read: sleep, heart rate, workouts.</li>
+      <li><strong>What is read:</strong> for about the last month, your sleep (how long, and the stages if your device records them), overnight heart rate variability and resting heart rate; for about the last 15 weeks, the workouts other apps saved there (type, start and end, distance). The App reads only while you use it, never in the background, and never changes or adds anything in Apple Health or Health Connect.</li>
+      <li><strong>What it is used for:</strong> the <em>Last night</em> card in Balance, which compares each value with your own normal; the <em>Ready for</em> suggestions, which may point to an easier day after a night outside your normal; and your training load, where a workout from another app counts once you rate how hard it was. These are suggestions from a training log, not medical advice.</li>
+      <li><strong>Stays on your phone:</strong> the values are read when they are needed and are <strong>not saved</strong> by the App. Only your choices and the ratings you give workouts are kept, on your phone. None of it is part of the App's backups (local or cloud), and none of it is sent to us, to a coach, or to the AI assistant.</li>
+      <li><strong>Never sold, never for advertising:</strong> we do not sell this data, use it for advertising or marketing, or share it with anyone. The App's use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the <strong>Limited Use</strong> requirements.</li>
+      <li><strong>Your control:</strong> Settings &rsaquo; Your body &rsaquo; Apple Health (or Health Connect) &rsaquo; <em>Stop using Health data</em> ends the reading and deletes your ratings. On Android this also gives the access back; on iPhone you can remove it in the Health app under Sharing &rsaquo; Apps.</li>
+    </ul>
+
     <h2>PHOTOS, VIDEOS &amp; NOTIFICATIONS</h2>
     <ul>
       <li><strong>Photos and videos:</strong> to build a dive reel or a share card, the App asks for access to your photo library. On iPhone it looks at the recording times of your videos to suggest the ones filmed during your dive; on Android you pick them yourself. The App saves finished reels to your library. Your photos and videos are processed on your device and are <strong>never uploaded</strong> by the App; a reel or card leaves your phone only when you share it yourself.</li>
+      <li><strong>Screenshot import:</strong> when you import a workout or a dive from screenshots you pick, the App reads the text in them on your phone (with Apple's text recognition on iPhone, Google's ML Kit on Android). The screenshots are never uploaded. ML Kit sends Google technical usage data (device and app information, an installation identifier, performance and errors), but never the images or their text.</li>
       <li><strong>Notifications:</strong> during a workout, the App can announce the next exercise while your phone is locked. These notifications are scheduled on your device; nothing is sent to us or to a push-notification service. The App asks for permission first, and you can turn notifications off in your phone's settings.</li>
     </ul>
 
@@ -121,13 +134,13 @@
     </ul>
 
     <h2>WHERE YOUR DATA IS STORED</h2>
-    <p>Your logbook, cycle data, photos and settings are stored on your device. Account and cloud data, including any cycle days you share with a coach, is stored on Supabase servers in the <strong>European Union (Frankfurt, Germany)</strong>. Data reaches the United States in three cases: the App's update check with Expo (no training data, see <em>Online Services</em>), purchase verification with RevenueCat (see <em>Purchases &amp; Subscriptions</em>), and, only when you use it, the AI assistant (see <em>AI Assistant</em>). Place-name lookups are handled by Apple or Google under their own policies.</p>
+    <p>Your logbook, cycle data, photos and settings are stored on your device. Account and cloud data, including any cycle days you share with a coach, is stored on Supabase servers in the <strong>European Union (Frankfurt, Germany)</strong>. Data reaches the United States in three cases: the App's update check with Expo (no training data, see <em>Online Services</em>), purchase verification with RevenueCat (see <em>Purchases &amp; Subscriptions</em>), and, only when you use it, the AI assistant (see <em>AI Assistant</em>). Place-name lookups, and on Android the usage data of Google's ML Kit (see Photos, Videos &amp; Notifications), are handled by Apple or Google under their own policies.</p>
 
     <h2>PURCHASES &amp; SUBSCRIPTIONS</h2>
     <p>When you buy a subscription or a one-time purchase, the transaction is processed by Apple or Google. We use RevenueCat, a subscription-management provider, to verify, deliver, and restore your purchases. For this purpose RevenueCat receives your purchase history along with an app-generated identifier and a device identifier. This information is used only to provide the features you bought. It is not used to track you across other apps or for advertising. RevenueCat is based in the United States; the transfer is safeguarded by the EU Standard Contractual Clauses in RevenueCat's data-processing agreement with us.</p>
 
     <h2>ANALYTICS &amp; TRACKING</h2>
-    <p>The App uses <strong>no</strong> analytics services, advertising SDKs, or tracking pixels, and does not track you across other apps or websites. The only third parties are those described in this policy: RevenueCat (purchases), Supabase (accounts, cloud storage and the new-version notice), Expo (app updates), Bunny.net (videos), Apple or Google (place names), and Anthropic (only if you use the AI assistant). Each is used solely to provide the App.</p>
+    <p>The App uses <strong>no</strong> analytics services, advertising SDKs, or tracking pixels, and does not track you across other apps or websites. The only third parties are those described in this policy: RevenueCat (purchases), Supabase (accounts, cloud storage and the new-version notice), Expo (app updates), Bunny.net (videos), Apple or Google (place names, and on Android Google's ML Kit for screenshot import), and Anthropic (only if you use the AI assistant). Each is used solely to provide the App.</p>
 
     <h2>DATA SHARING</h2>
     <p>We do not sell your data and never share it for advertising. Data is shared only as needed to provide the App:</p>
@@ -137,12 +150,13 @@
       <li><strong>Expo</strong>: technical update requests (App version, platform, installation identifier, IP address), to deliver App updates.</li>
       <li><strong>Bunny.net</strong>: video requests and IP address, to stream exercise and course videos (EU).</li>
       <li><strong>Apple / Google</strong>: the GPS coordinates of imported dive sessions, to look up place names.</li>
+      <li><strong>Google</strong> (Android only): technical usage data from ML Kit, which reads the screenshots you import on your phone.</li>
       <li><strong>Your coach</strong>: if you connect with one, the coaching data described under <em>Cloud Account &amp; Sync</em>, and cycle days only if you choose to share them.</li>
       <li><strong>Anthropic</strong>: if you use the AI assistant, your question and the aggregated figures needed to answer it, to generate the response (United States, under Standard Contractual Clauses; see <em>AI Assistant</em>).</li>
     </ul>
 
     <h2>LEGAL BASIS</h2>
-    <p>Where the GDPR applies, we process your data on the basis of: providing the service you requested (Art. 6(1)(b)) for account, coaching, video and update features; your consent (Art. 6(1)(a)), which you give at sign-up and can withdraw at any time; and our legitimate interest in operating, securing and improving the usefulness of the App (Art. 6(1)(f)), which covers the new-version notice and place-name lookups. For the AI assistant, and specifically for any health-related figures it may include, and for cycle tracking and any cycle data you share with a coach, we rely on your <strong>explicit consent</strong> (Art. 6(1)(a) and Art. 9(2)(a)), which you give before first use and can withdraw at any time.</p>
+    <p>Where the GDPR applies, we process your data on the basis of: providing the service you requested (Art. 6(1)(b)) for account, coaching, video and update features; your consent (Art. 6(1)(a)), which you give at sign-up and can withdraw at any time; and our legitimate interest in operating, securing and improving the usefulness of the App (Art. 6(1)(f)), which covers the new-version notice and place-name lookups. For the AI assistant, and specifically for any health-related figures it may include, for cycle tracking and any cycle data you share with a coach, and for data you let the App read from Apple Health or Health Connect, we rely on your <strong>explicit consent</strong> (Art. 6(1)(a) and Art. 9(2)(a)), which you give before first use and can withdraw at any time.</p>
 
     <h2>YOUR RIGHTS</h2>
     <p>You can exercise these rights at any time, directly in the App:</p>
@@ -150,7 +164,7 @@
       <li><strong>Access &amp; portability:</strong> export your cloud-account data under Settings &rsaquo; Account &rsaquo; Export my data, and your on-device logbook under Settings &rsaquo; Backup &amp; restore. Exports are provided in a standard machine-readable (JSON) format.</li>
       <li><strong>Erasure:</strong> permanently delete your account and all of its cloud data under Settings &rsaquo; Account &rsaquo; Delete account &amp; data.</li>
       <li><strong>Rectification:</strong> edit your profile and entries within the App.</li>
-      <li><strong>Withdraw consent:</strong> sign out, disconnect from a coach, delete your account, stop using the AI assistant, or turn off cycle tracking or cycle sharing under Settings &rsaquo; Your body &rsaquo; Cycle tracking. Withdrawing consent does not affect processing that happened before.</li>
+      <li><strong>Withdraw consent:</strong> sign out, disconnect from a coach, delete your account, stop using the AI assistant, turn off cycle tracking or cycle sharing under Settings &rsaquo; Your body &rsaquo; Cycle tracking, or stop using Health data under Settings &rsaquo; Your body &rsaquo; Apple Health (or Health Connect). Withdrawing consent does not affect processing that happened before.</li>
       <li><strong>Object:</strong> where we rely on legitimate interest (Art. 6(1)(f)), you can object to the processing at any time (Art. 21 GDPR) by contacting us.</li>
     </ul>
     <p>You also have the right to lodge a complaint with a data-protection supervisory authority.</p>
@@ -162,6 +176,7 @@
     <ul>
       <li><strong>On-device data:</strong> delete individual sessions in the App, or uninstall the App (removes all local data).</li>
       <li><strong>Cycle data:</strong> Settings &rsaquo; Your body &rsaquo; Cycle tracking &rsaquo; <em>Delete all cycle data</em> removes every cycle entry on your device and any copy shared with a coach.</li>
+      <li><strong>Health data:</strong> Settings &rsaquo; Your body &rsaquo; Apple Health (or Health Connect) &rsaquo; <em>Stop using Health data</em> deletes everything the App keeps about it.</li>
       <li><strong>Account &amp; cloud data:</strong> Settings &rsaquo; Account &rsaquo; Delete account &amp; data permanently removes your account and everything stored for it on our servers. This cannot be undone.</li>
     </ul>
 
