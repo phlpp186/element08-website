@@ -53,7 +53,7 @@
     <p>The data controller responsible for your data is Apnea Advantage, Philipp Heinzelmann, Amselweg 9, 73560 B&ouml;bingen an der Rems, Germany (see also our <a href="impressum.html">Impressum</a>). For any privacy question or request, contact <a href="mailto:apnea.advantage@gmail.com">apnea.advantage@gmail.com</a>.</p>
 
     <h2>DATA COLLECTION</h2>
-    <p>By default, your training data stays on your device: the App does not require an account and works fully offline. Your logbook leaves your device only when you use a feature that needs it: cloud backup, coaching, or the AI assistant. A few functions contact online services without an account (app updates, exercise videos, place names); they are listed under <em>Online Services</em> below, together with exactly what they receive.</p>
+    <p>By default, your training data stays on your device: the App does not require an account and works fully offline. Your logbook leaves your device only when you use a feature that needs it: cloud backup, coaching, or the AI assistant. A few functions contact online services without an account (app updates, videos, fonts, place names); they are listed under <em>Online Services</em> below, together with exactly what they receive.</p>
     <ul>
       <li><strong>Training sessions:</strong> Stored locally on your device. This includes timers, block timelines, contraction markers, ratings, and notes.</li>
       <li><strong>Fitness workouts:</strong> the strength, interval and conditioning workouts you complete, with exercises, sets, repetitions, weights and times. Stored locally as part of your logbook.</li>
@@ -109,6 +109,8 @@
       <li><strong>App updates (Expo):</strong> when the App starts, it checks for and downloads small updates to its own code from Expo's update service (650 Industries, Inc., United States). The request carries the App's version, your platform (iOS or Android), and a random installation identifier created by the update system; it contains none of your training data. Expo is certified under the EU-U.S. Data Privacy Framework, which safeguards this transfer.</li>
       <li><strong>New-version notice (Supabase):</strong> the App asks our EU server (Supabase, Frankfurt) which App version is current, so it can tell you when a store update is available. No account or personal data is sent.</li>
       <li><strong>Exercise and course videos (Bunny.net):</strong> exercise clips and training videos are streamed from the content-delivery network of BunnyWay d.o.o. (Slovenia, EU), which receives the request for the video you open.</li>
+      <li><strong>Lesson videos on YouTube (Google):</strong> some course lessons play in YouTube's player inside the App. When you open one of them, YouTube (Google Ireland Limited) receives the request, and its player may store cookies or similar identifiers on your device and record what you watch, under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>. The preview pictures of these lessons also come from YouTube.</li>
+      <li><strong>Fonts (jsDelivr):</strong> if you set the App to Chinese, Japanese, Korean or Thai, it downloads the font for that language from the public content-delivery network jsDelivr the first time, which receives the request for the font.</li>
       <li><strong>Place names (Apple / Google):</strong> when an imported dive session contains GPS coordinates and no location, the App asks your phone's built-in place-lookup service for the name of the place (for example "Dahab, Egypt"). The session's coordinates are sent to Apple (on iPhone) or Google (on Android) for this and are handled under their privacy policies. The App never reads where your phone is and needs no location permission. If you prefer, type the location yourself before importing, or remove the place name afterwards.</li>
     </ul>
 
@@ -134,13 +136,13 @@
     </ul>
 
     <h2>WHERE YOUR DATA IS STORED</h2>
-    <p>Your logbook, cycle data, photos and settings are stored on your device. Account and cloud data, including any cycle days you share with a coach, is stored on Supabase servers in the <strong>European Union (Frankfurt, Germany)</strong>. Data reaches the United States in three cases: the App's update check with Expo (no training data, see <em>Online Services</em>), purchase verification with RevenueCat (see <em>Purchases &amp; Subscriptions</em>), and, only when you use it, the AI assistant (see <em>AI Assistant</em>). Place-name lookups, and on Android the usage data of Google's ML Kit (see Photos, Videos &amp; Notifications), are handled by Apple or Google under their own policies.</p>
+    <p>Your logbook, cycle data, photos and settings are stored on your device. Account and cloud data, including any cycle days you share with a coach, is stored on Supabase servers in the <strong>European Union (Frankfurt, Germany)</strong>. Data reaches the United States in three cases: the App's update check with Expo (no training data, see <em>Online Services</em>), purchase verification with RevenueCat (see <em>Purchases &amp; Subscriptions</em>), and, only when you use it, the AI assistant (see <em>AI Assistant</em>). Place-name lookups, lessons played on YouTube, and on Android the usage data of Google's ML Kit (see Photos, Videos &amp; Notifications), are handled by Apple or Google under their own policies.</p>
 
     <h2>PURCHASES &amp; SUBSCRIPTIONS</h2>
     <p>When you buy a subscription or a one-time purchase, the transaction is processed by Apple or Google. We use RevenueCat, a subscription-management provider, to verify, deliver, and restore your purchases. For this purpose RevenueCat receives your purchase history along with an app-generated identifier and a device identifier. This information is used only to provide the features you bought. It is not used to track you across other apps or for advertising. RevenueCat is based in the United States; the transfer is safeguarded by the EU Standard Contractual Clauses in RevenueCat's data-processing agreement with us.</p>
 
     <h2>ANALYTICS &amp; TRACKING</h2>
-    <p>The App uses <strong>no</strong> analytics services, advertising SDKs, or tracking pixels, and does not track you across other apps or websites. The only third parties are those described in this policy: RevenueCat (purchases), Supabase (accounts, cloud storage and the new-version notice), Expo (app updates), Bunny.net (videos), Apple or Google (place names, and on Android Google's ML Kit for screenshot import), and Anthropic (only if you use the AI assistant). Each is used solely to provide the App.</p>
+    <p>The App uses <strong>no</strong> analytics services, advertising SDKs, or tracking pixels, and does not track you across other apps or websites. The only third parties are those described in this policy: RevenueCat (purchases), Supabase (accounts, cloud storage and the new-version notice), Expo (app updates), Bunny.net (videos), YouTube (some course lessons), jsDelivr (fonts), Apple or Google (place names, and on Android Google's ML Kit for screenshot import), and Anthropic (only if you use the AI assistant). Each is used solely to provide the App. YouTube's player may use cookies and identifiers of its own (see <em>Online Services</em>).</p>
 
     <h2>DATA SHARING</h2>
     <p>We do not sell your data and never share it for advertising. Data is shared only as needed to provide the App:</p>
@@ -149,6 +151,8 @@
       <li><strong>Supabase</strong>: your account and cloud data, to provide accounts, cloud backup, and coaching (EU-hosted, as above).</li>
       <li><strong>Expo</strong>: technical update requests (App version, platform, installation identifier, IP address), to deliver App updates.</li>
       <li><strong>Bunny.net</strong>: video requests and IP address, to stream exercise and course videos (EU).</li>
+      <li><strong>YouTube (Google)</strong>: video and preview-picture requests and IP address, to play some course lessons.</li>
+      <li><strong>jsDelivr</strong>: font requests and IP address, to show Chinese, Japanese, Korean and Thai.</li>
       <li><strong>Apple / Google</strong>: the GPS coordinates of imported dive sessions, to look up place names.</li>
       <li><strong>Google</strong> (Android only): technical usage data from ML Kit, which reads the screenshots you import on your phone.</li>
       <li><strong>Your coach</strong>: if you connect with one, the coaching data described under <em>Cloud Account &amp; Sync</em>, and cycle days only if you choose to share them.</li>
